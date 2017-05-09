@@ -1,1 +1,1 @@
-Just download the thing and cross your fingers the robot moves
+Just download the thing and cross your fingers hope the robot moves
